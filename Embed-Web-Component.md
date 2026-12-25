@@ -2,7 +2,7 @@
 
 `<molecular-motion>` plays a mechanism inside your own page. It needs no React, no build step and no iframe, and it takes the light or dark theme of the page. If you cannot add a script to your site, use an [iframe](https://github.com/alvaroestebanperez/molecular-motion/wiki/Export-and-Share#put-an-interactive-player-on-a-website) instead.
 
-> The package is not on npm yet, so the CDN address below will only work after the next release. Until then, clone the repository, run `npm ci` and `npm run build`, and copy `packages/element/dist/molecular-motion.js` to your site. Use its path where the examples have the CDN address.
+The examples load the newest version from a CDN. For a page that has to last, pin one: `@molecular-motion/element@0.4.0/dist/molecular-motion.js`. You can also download that file and serve it from your own site.
 
 ## In an HTML page
 
@@ -104,4 +104,4 @@ Adjust `/w/index.php` to the script path of your wiki. Hosted wikis often restri
 - **“The mechanism could not be loaded”.** Open the `src` address in the browser. If it is on another domain, that server must send CORS headers.
 - **“The mechanism is not valid”.** Paste the YAML in the [playground](https://molecular-motion.alvaroesteban.dev/app/#/playground) and fix the paths the message names.
 
-<!-- Published from docs/wiki/Embed-Web-Component.md f1ff6e57b190d9ca4217e532b2d4d095255b28a193e0dc16dbff1cea34d4bb22 -->
+<!-- Published from docs/wiki/Embed-Web-Component.md 79abe2faaca452118f8b3485f00e3047cdd4e318255ad5d35837f7fbf12de946 -->

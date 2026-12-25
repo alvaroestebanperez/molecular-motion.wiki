@@ -160,7 +160,7 @@ For the seven steps of the gene-expression example this takes the inlined SVG fr
 
 ## Draw in 3D
 
-[`@molecular-motion/three`](https://github.com/alvaroestebanperez/molecular-motion/blob/main/packages/three/README.md) draws the same scenes with three.js. It is not on npm yet. To try it, choose **3D** in the [viewer](https://molecular-motion.alvaroesteban.dev/app/#/mechanisms/parp1-ssb-repair) or run this repository locally.
+[`@molecular-motion/three`](https://github.com/alvaroestebanperez/molecular-motion/blob/main/packages/three/README.md) draws the same scenes with three.js. To see it first, choose **3D** in the [viewer](https://molecular-motion.alvaroesteban.dev/app/#/mechanisms/parp1-ssb-repair).
 
 ## Where to look next
 
@@ -171,4 +171,4 @@ For the seven steps of the gene-expression example this takes the inlined SVG fr
 - [three.js API](https://github.com/alvaroestebanperez/molecular-motion/blob/main/packages/three/README.md) for the optional 3D renderer.
 - [Document schema](https://github.com/alvaroestebanperez/molecular-motion/blob/main/packages/core/schema.json) for editor tooling.
 
-<!-- Published from docs/wiki/Developer-Guide.md 704dc8f0a869f2ebbf0af12f9a3f7d74c603b990e60a5561336090b4bce8a096 -->
+<!-- Published from docs/wiki/Developer-Guide.md eadb62967b0fe0e06c54846a1509e8d20f6fd40547e4e43f3afdc98241717740 -->
