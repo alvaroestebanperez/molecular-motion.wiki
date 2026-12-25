@@ -18,7 +18,7 @@ The app encodes edited documents in the part of the URL after `#`. Anyone who re
 
 ## Why does my link fail to open?
 
-Copy the entire link, including the fragment after `#`. If a chat tool shortened it or the document exceeds the [sharing limits](https://github.com/alvaroestebanperez/molecular-motion/blob/main/README.md#share-a-mechanism), send the YAML as a file. The recipient can paste it into the [playground](https://molecular-motion.alvaroesteban.dev/app/#/playground).
+Copy the entire link, including the fragment after `#`. If a chat tool shortened it or the document exceeds the [sharing limits](https://github.com/alvaroestebanperez/molecular-motion/wiki/Export-and-Share#sharing-limits), send the YAML as a file. The recipient can paste it into the [playground](https://molecular-motion.alvaroesteban.dev/app/#/playground).
 
 ## Why is video unavailable?
 
@@ -34,4 +34,4 @@ No. Playback speed is a presentation setting. The author chooses the sequence an
 
 [Report a problem or suggest a correction](https://github.com/alvaroestebanperez/molecular-motion/wiki/Contributing)
 
-<!-- Published from docs/wiki/FAQ.md 666f45161cee4b803c5d9c89ab16a61fb8999d3462cd1039ed56abd5dfdc6a49 -->
+<!-- Published from docs/wiki/FAQ.md ab6c5fb28731c445f769270ddc0909729416c2d94c72c94bd1dd69e55dc073b9 -->

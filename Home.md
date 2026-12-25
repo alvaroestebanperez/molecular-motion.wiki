@@ -14,6 +14,7 @@ Turn a sequence of molecular events into an interactive figure. Start with a wor
 | Draw my own figure | [YAML guide](https://github.com/alvaroestebanperez/molecular-motion/wiki/YAML-Guide) | A two-step binding example you can adapt |
 | Understand the symbols | [Visual language](https://github.com/alvaroestebanperez/molecular-motion/wiki/Visual-Language) | A figure legend for your audience |
 | Prepare a talk or article | [Export and share](https://github.com/alvaroestebanperez/molecular-motion/wiki/Export-and-Share) | A still, animation, editable link or embedded player |
+| Add figures to a wiki or static site | [Embed with one HTML tag](https://github.com/alvaroestebanperez/molecular-motion/wiki/Embed-Web-Component) | A player in your own page, from a YAML file |
 | Add a figure to a project | [Developer guide](https://github.com/alvaroestebanperez/molecular-motion/wiki/Developer-Guide) | A React component or a standalone SVG |
 | Publish an example | [Community gallery](https://github.com/alvaroestebanperez/molecular-motion/wiki/Community-Gallery) | A submission with public credit and references |
 
@@ -25,4 +26,4 @@ Turn a sequence of molecular events into an interactive figure. Start with a wor
 
 Figures show an authored sequence of events. Positions, sizes and playback times are schematic. Check the sources on an example's page before teaching or citing it.
 
-<!-- Published from docs/wiki/Home.md b725d83285832cf7bd7f6723aeac36529101fc9862b6e1c5a53170d6fee167ac -->
+<!-- Published from docs/wiki/Home.md 83684c76c56934bf1c9a3164a6ab2a2bee6b672d971b5594725e0a110d4ff1ee -->

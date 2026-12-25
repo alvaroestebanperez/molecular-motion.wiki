@@ -10,6 +10,7 @@
 
 - [YAML guide](https://github.com/alvaroestebanperez/molecular-motion/wiki/YAML-Guide)
 - [Export and share](https://github.com/alvaroestebanperez/molecular-motion/wiki/Export-and-Share)
+- [Embed with one HTML tag](https://github.com/alvaroestebanperez/molecular-motion/wiki/Embed-Web-Component)
 - [Developer guide](https://github.com/alvaroestebanperez/molecular-motion/wiki/Developer-Guide)
 
 **Community**
@@ -20,4 +21,4 @@
 
 [Playground](https://molecular-motion.alvaroesteban.dev/app/#/playground) · [Action reference](https://github.com/alvaroestebanperez/molecular-motion/blob/main/docs/actions.md)
 
-<!-- Published from docs/wiki/_Sidebar.md 3b1fe1578ca3fb7fdbbc0b89e8917f691625ec878f52534d3d7b018af7853d6c -->
+<!-- Published from docs/wiki/_Sidebar.md d8645e83bd9acea97118decd32833e26ab468360a017e3847da6251f50e4dc13 -->
